@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-scene-dial.git
-    commit_sha: 25d9c6033faeb695b98f697191280fa5cfa89ba0
+    commit_sha: d074dd658a74ca125f01bd33fce5fc5d8aa30c10
 category: smart-home
 short_description: "A wheel remote for Philips Hue lights: pick a room, set a scene in its own colours, switch and dim."
 description: |-
@@ -47,6 +47,10 @@ description: |-
   - Everything else stays on your home network, between the bar and your bridge.
   - The key your bridge gives the app is kept on the bar and sent only to your bridge.
   - Full privacy policy: [PRIVACY.md](https://github.com/DeepShift-Dev/busybar-scene-dial/blob/main/PRIVACY.md)
+
+  ## Support
+
+  Questions, bugs and ideas: https://github.com/DeepShift-Dev/busybar-scene-dial/issues
 changelog: "First release: rooms and zones, scenes shown in their own colours, on and off, brightness, pairing with the bridge's button, a demo home to try it without a bridge, and first-launch tips that can be shown again."
 screenshots:
   - screenshots/front-1.png
