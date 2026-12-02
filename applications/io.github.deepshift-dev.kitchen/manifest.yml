@@ -1,0 +1,47 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/DeepShift-Dev/busybar-kitchen-timers.git
+    commit_sha: b0712f5e4b50b73a399a3da3129d09f1e2c828f3
+category: utilities
+short_description: Up to four kitchen timers at once, each with a picture of its food, so you know which one just went off.
+description: |-
+  Kitchen Timers keeps up to four timers on your BUSY Bar at once, such as a whole pasta dinner: pasta on the boil, sauce simmering, garlic bread in the oven, veg steaming. When one is done, the alarm says which.
+
+  ## What it shows
+
+  - **One timer at a time, large**: its food as a little picture, its name, and the time left in big digits. The picture steams while the timer runs.
+  - **All four at a glance**: a dot for each timer down the right edge, green while it runs, amber when paused, red when done and grey when ready. A running dot blinks slowly in its last minute and fast in its last ten seconds, so you see which one is nearly done.
+  - **An alarm that names the food**: Pasta, or Pasta and Sauce when two finish together, with a red Done, a kitchen bell and the status lights blinking, until you press Start/Pause or Back. The other timers keep running. If nobody comes, it goes quiet after an hour and leaves a note of when the time was up.
+  - **How long ago**: a finished timer counts up the time since it ended.
+  - **Long cooks**: up to 12 hours, shown in hours and minutes.
+  - **The back display** lists all four timers with their state and time, and names every control that does something right now.
+
+  ## Controls
+
+  - **Turn the wheel**: set the time of a ready timer, or add or take time from one that runs. A fast spin goes further. At 30 seconds or 12 hours the digits give a small nudge and a soft note.
+  - **Start/Pause**: start, pause and go on; stop the alarm; clear a finished timer.
+  - **OK**: next timer.
+  - **Hold OK**: choose the food, A to Z: baked potato, bread, chicken, cookies, eggs, fish, garlic bread, oatmeal, oven, pasta, pizza, potatoes, rice, roast, sauce, soup, tea, veg, your own names in their places, and Other, a plain clock, last.
+  - **Hold Start/Pause**: reset the timer. A bar fills along the bottom while you hold; let go early and nothing changes. Reset a running timer by mistake? Press OK within five seconds to undo.
+  - **Back**: stop the alarm, or leave the app. While a timer runs it asks first, because timers ring only while the app is open: press Back again to leave.
+
+  A first launch sets out a pasta dinner (Pasta, Sauce, Garlic bread and Veg, each to start in its own time so everything is ready together) and shows six short tips, one control each, each with a picture of its button and the button's name in blue.
+
+  ## Settings
+
+  - **Your own timers**: names separated by commas, each with its minutes if you like, typed in the BUSY Bar's web page (the food chooser shows the bar's address). For example: Lasagne 45, Soup 20, Porridge. Each finds its picture by its words, or gets the clock. A name of the app's own, such as Eggs 6, changes its time.
+  - **Jump to next**: after 20 seconds untouched, the front shows the timer that finishes next. On by default.
+  - **Sounds**: the button sounds. The alarm bell always rings, at the bar's own volume.
+  - **Show tips**: once, or every time the app opens.
+
+  Timers are saved as they change, so they keep counting while the app is closed or the bar restarts, and a timer that ran out meanwhile rings when you open the app again (within the hour). Kitchen Timers works offline, needs no account and sends nothing anywhere.
+changelog: "First release: four named kitchen timers at once, an alarm that names the food that is done, food pictures that steam while they cook, hours for long cooks, and a back display that lists every timer."
+screenshots:
+  - screenshots/front-2.png
+  - screenshots/front-3.png
+  - screenshots/front-1.png
+  - screenshots/front-4.png
+back_screenshots:
+  - screenshots/back-1.png
+  - screenshots/back-2.png
