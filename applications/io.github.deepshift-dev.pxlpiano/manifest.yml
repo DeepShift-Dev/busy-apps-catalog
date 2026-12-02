@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-pixel-piano.git
-    commit_sha: a3370ee40f6e3ebcb2b2f740708e9a71a221c15b
+    commit_sha: 23f912711ee6c9a2666aa23da33dbb85f2e0592b
 category: music
 short_description: Which keys make that chord or scale? Dial it in and the notes light up on a two-octave pixel piano.
 description: |-
@@ -36,6 +36,10 @@ description: |-
   A change made in the BUSY Bar's web page shows within a few seconds, without restarting the app.
 
   Pixel Piano works offline, needs no account and sends nothing anywhere. It remembers where you left off.
+
+  ## Support
+
+  Questions, bugs and ideas: https://github.com/DeepShift-Dev/busybar-pixel-piano/issues
 changelog: "First release: 14 scales, 15 chords with every inversion, the seven chords of a key, notes played up or down, and a back display with every degree and note name."
 screenshots:
   - screenshots/front-1.png
