@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-sweat-break.git
-    commit_sha: 1a607fddbc369009932efd216d39b843a66facd1
+    commit_sha: 69ad97e7d2ce2f302568c67003a2995acebc22ac
 category: productivity
 short_description: "No-equipment workouts, from a desk break to a full session: a little figure shows each move while the bar keeps time."
 description: |-
@@ -55,6 +55,10 @@ description: |-
   Sweat Break times workouts; it is not medical advice. Stop at once if anything hurts or you feel dizzy, faint or short of breath. If you are unsure whether these exercises are right for you, check with a doctor first.
 
   Sweat Break works offline, needs no account and sends nothing anywhere.
+
+  ## Support
+
+  Questions, bugs and ideas: https://github.com/DeepShift-Dev/busybar-sweat-break/issues
 changelog: "First release: three interval workouts timed to the second and a strength workout, an on-bar editor with 15 animated exercises in five groups, timed rests and rounds, sounds, a cheering finish with sets, reps and day streaks."
 screenshots:
   - screenshots/front-1.png
