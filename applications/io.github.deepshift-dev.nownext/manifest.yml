@@ -2,8 +2,8 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-now-and-next.git
-    commit_sha: 2db784ec5e3c3cf42c34aa1cc9c6ba23de228948
-category: productivity
+    commit_sha: c2589de353a02fa83e70e3045a129bb954f26b84
+category: clocks
 short_description: "A Now and Next board for the family: what is happening now and what comes next, in pictures, all day."
 description: |-
   Now & Next shows the family what is happening now and what comes next. A Now and Next board is a well-known visual support for young children and for anyone with ADHD: the day stops being a surprise, with no clock to race.
