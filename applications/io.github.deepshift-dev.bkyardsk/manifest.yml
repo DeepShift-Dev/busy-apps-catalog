@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-backyard-sky.git
-    commit_sha: f08a6f546fb2504a470370636c759e48481ac73c
+    commit_sha: 7c938f095aa98abddc72d7d3e09b83d43e6bceb6
 category: info-feeds
 short_description: "Tonight's planets, Moon and meteor showers from your town: which way to look, how high, and when."
 description: |-
@@ -51,6 +51,10 @@ description: |-
   ## Privacy
 
   The app sends nothing anywhere: it talks only to the BUSY Bar it runs on, and your town stays in the bar's own settings.
+
+  ## Support
+
+  Questions, bugs and ideas: https://github.com/DeepShift-Dev/busybar-backyard-sky/issues
 changelog: "First release: tonight's Moon, planets and next meteor shower from your town, each with which way to face, how high in fists and when; a Now list of what is up this minute; and a back display that draws the half of the sky you face."
 screenshots:
   - screenshots/front-1.png
