@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-step-by-step.git
-    commit_sha: f7cd562f4c2124b78db1eb539c9cdcf0fa0f6e5e
+    commit_sha: 7490fac92bf1d0792fb9bf0f878eb2e7542501df
 category: productivity
 short_description: "Mornings, homework, bedtime, one step at a time: each step has its own picture and timer. Build your own on the bar."
 description: |-
@@ -52,6 +52,10 @@ description: |-
   - **Show tips**: show the first-launch tips once, or every time.
 
   Step by Step works offline, needs no account and sends nothing anywhere.
+
+  ## Support
+
+  Questions, bugs and ideas: https://github.com/DeepShift-Dev/busybar-step-by-step/issues
 changelog: "First release: six routines, an on-bar editor with 35 animated steps in six groups, a timer for every step, sounds and day streaks."
 screenshots:
   - screenshots/front-7.png
