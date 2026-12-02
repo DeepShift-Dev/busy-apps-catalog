@@ -2,8 +2,8 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-kitchen-timers.git
-    commit_sha: b0712f5e4b50b73a399a3da3129d09f1e2c828f3
-category: utilities
+    commit_sha: 0fad5d0dcda752f81bbf4be1ee8454a84f753c44
+category: clocks
 short_description: Up to four kitchen timers at once, each with a picture of its food, so you know which one just went off.
 description: |-
   Kitchen Timers keeps up to four timers on your BUSY Bar at once, such as a whole pasta dinner: pasta on the boil, sauce simmering, garlic bread in the oven, veg steaming. When one is done, the alarm says which.
