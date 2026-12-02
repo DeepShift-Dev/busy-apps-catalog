@@ -2,11 +2,11 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-initiative.git
-    commit_sha: d4cb77bf640f2d44217e4f73fc2472cabbe9f595
+    commit_sha: d9a0fa584cef408dfddfdebf42a3468de41b9c0e
 category: games
 short_description: "Turn order for tabletop RPG fights. The table sees whose turn it is; the game master sees the whole order and effects."
 description: |-
-  Initiative runs a tabletop RPG fight on the table. Press Start and the turn passes: a slash sweeps across the dimmed display, a short sound plays and the lights blink, so everyone sees at a glance whose turn it is. The back display gives the game master the whole order, the round, and every effect with the rounds it has left. It works with any game that takes turns in an order.
+  Initiative runs a tabletop RPG fight on the table. Press Start and the turn passes with a slash, a sound and a blink of the lights, so everyone sees at a glance whose turn it is. The back display gives the game master the whole order, the round, and every effect with the rounds it has left. It works with any game that takes turns in an order.
 
   ## Setting up, with no typing
 
@@ -23,9 +23,9 @@ description: |-
   - Turn the wheel to look ahead in the order. Press **OK** on anyone for a menu:
   - **Mark down**: they stay listed and their turn is skipped. **Back up** undoes it. When the last monster falls, you are asked to declare victory: a treasure chest bursts open with a fanfare.
   - **Add effect**: Poison, Burn, Stun, Slow, Sleep, Fear, Blind, Weak, Bless, Shield, Hidden or Haste, for 1 to 20 rounds. An effect loses a round each time its owner's turn ends (one put on during their own turn starts counting from their next), shows under their name on their turn, and is announced when it wears off. Set an effect to 0 rounds to end it early.
-  - **Delay**: on their own turn, pick who they go after. They take that place in the order.
+  - **Delay**: on their own turn, pick who they go after.
   - **Initiative** and **Remove**, for corrections and those who leave.
-  - **Hold OK** adds someone mid-fight; they take their place in the order.
+  - **Hold OK** adds someone mid-fight, in their place in the order.
   - **Declare victory** or **Declare defeat** settles a fight early. **End fight** keeps the heroes and asks their new numbers.
 
   ## Two displays, two audiences
@@ -38,7 +38,7 @@ description: |-
 
   - **Party names**: type the players' characters once in the BUSY Bar's web page, separated by commas. Add a role after a name for its icon: "Mira wizard, Tobin knight, Ash". They join every new fight.
   - **Main display faces**: Players (the usual way) or Me.
-  - **Hide monsters**: the main display says "Foe" for every monster. The back display shows everything.
+  - **Hide monsters**: the main display says "Foe" for every monster.
   - **Turn animation** and **Sounds** can be switched off; the lights still blink.
   - **Show tips**: Once (the first time) or Always.
 
@@ -47,7 +47,7 @@ description: |-
   - The fight is saved after every change. Leaving the app, a BUSY session or a restart loses nothing.
   - **Remove**, **End fight** and **Clear all** ask first: **Start** says yes, **Back** says no.
   - Up to 16 in a fight, and up to 3 effects on each.
-  - Nothing leaves the BUSY Bar. The app uses no network.
+  - Nothing leaves the BUSY Bar: the app uses no network.
   - All names, icons, animations and sounds were made for this app. It contains no rules or content from any game publisher.
 
   ## Controls
@@ -56,6 +56,10 @@ description: |-
   - **Wheel**: move along the list; change a number.
   - **OK**: choose; in a fight, the menu for the one picked. **Hold OK**: add someone.
   - **Back**: one screen back. In a fight, take the last turn back (or **Hold Start**); with none left, Back twice leaves.
+
+  ## Support
+
+  Questions, bugs and ideas: https://github.com/DeepShift-Dev/busybar-initiative/issues
 changelog: "First release: a turn tracker for tabletop RPG fights on two displays, with 24 animated heroes and monsters, effects that count themselves down, undo with Back, and a declared victory or defeat."
 screenshots:
   - screenshots/front-1.png
