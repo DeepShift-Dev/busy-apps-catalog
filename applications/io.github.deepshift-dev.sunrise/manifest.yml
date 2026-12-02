@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-sunrise.git
-    commit_sha: d2d658356f6f3872ab8d17adb881c6c092e4f6e2
+    commit_sha: b8846a23b6fd63dc79e33c51f51ff26773b5e152
 category: clocks
 short_description: "A wake-up light for the bedside: a sunrise glow before your alarm, and an OK-to-get-up light for children."
 description: |-
@@ -40,6 +40,10 @@ description: |-
   - The wake sound plays at the bar's volume; at volume 0 the alarm is light only, and the back display says so.
   - Settings: who sleeps (adult, the default, or child), dawn length (10 to 45 minutes), alarm days, snooze minutes, wake sound, night display, dawn brightness, wind down, wheel step, 24-hour clock, show tips (once or always).
   - Works offline, needs no account and sends nothing anywhere.
+
+  ## Support
+
+  Questions, bugs and ideas: https://github.com/DeepShift-Dev/busybar-sunrise/issues
 changelog: "First release: a dim red night clock, a wake-up light with rising brightness, soft chimes or birdsong that grow, snooze and stop, wind down of a length you choose, a one-minute demo of a whole night, and a children's mode with OK to get up."
 screenshots:
   - screenshots/front-1.png
