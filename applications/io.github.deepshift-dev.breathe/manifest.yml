@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-cairn.git
-    commit_sha: 01cf24d213d923b0a2018f72457ba56573c97c31
+    commit_sha: 1539ffc41a1a4720a1a17dd74b6f38f8fd54cc97
 category: productivity
 short_description: "Breathe with the whole display: its edges glow in and out with you, and a light circles round while you hold."
 description: |-
@@ -45,6 +45,10 @@ description: |-
   - A day counts toward the streak when a session is finished, or stopped once half its breaths or more were taken. A session stopped sooner still shows its breaths and counts in the totals. A session cut short by another app or a BUSY session counts the same way.
   - Left alone, the finish screen goes back to the patterns after two minutes.
   - Cairn is a timer and a glow to follow. It is not a medical device and gives no health advice. Breathe in a way that is comfortable for you, and stop if you feel dizzy.
+
+  ## Support
+
+  Questions, bugs and ideas: https://github.com/DeepShift-Dev/busybar-cairn/issues
 changelog: "First release: the whole display breathes, with a glow around its edges and a light that circles round during each hold; five breathing patterns, sessions of 1 to 10 minutes, soft cues and a gentle daily streak."
 screenshots:
   - screenshots/front-3.png
