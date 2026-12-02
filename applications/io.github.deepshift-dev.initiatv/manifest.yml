@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-initiative.git
-    commit_sha: 2279e83a4bbf3247fb518895f7d70a243dc81732
+    commit_sha: d4cb77bf640f2d44217e4f73fc2472cabbe9f595
 category: games
 short_description: "Turn order for tabletop RPG fights. The table sees whose turn it is; the game master sees the whole order and effects."
 description: |-
