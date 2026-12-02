@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-now-and-next.git
-    commit_sha: c2589de353a02fa83e70e3045a129bb954f26b84
+    commit_sha: f50c4f54e3d6c59debb2b4b67bf8df60a7d71b44
 category: clocks
 short_description: "A Now and Next board for the family: what is happening now and what comes next, in pictures, all day."
 description: |-
@@ -40,6 +40,10 @@ description: |-
   Each block runs until the next one begins. A change shows on the bar within 5 seconds. Two rows at the same time keep the first, and the back display says which row was left out.
 
   Now & Next works offline, needs no account and sends nothing anywhere.
+
+  ## Support
+
+  Questions, bugs and ideas: https://github.com/DeepShift-Dev/busybar-now-and-next/issues
 changelog: "First release: the day's Now and Next in 62 drawn pictures, planned in ten rows per plan with a time picker, the whole day on the back display, a chime and a move when a block begins, a heads-up before it, a look ahead with the wheel, the other plan for one day on OK, and any picture changed on the bar by holding OK."
 screenshots:
   - screenshots/front-2.png
