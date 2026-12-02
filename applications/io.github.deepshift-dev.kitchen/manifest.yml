@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-kitchen-timers.git
-    commit_sha: 0fad5d0dcda752f81bbf4be1ee8454a84f753c44
+    commit_sha: 24057d421f44d573255dff3fa2c1937c3ce5f82b
 category: clocks
 short_description: Up to four kitchen timers at once, each with a picture of its food, so you know which one just went off.
 description: |-
@@ -36,6 +36,10 @@ description: |-
   - **Show tips**: once, or every time the app opens.
 
   Timers are saved as they change, so they keep counting while the app is closed or the bar restarts, and a timer that ran out meanwhile rings when you open the app again (within the hour). Kitchen Timers works offline, needs no account and sends nothing anywhere.
+
+  ## Support
+
+  Questions, bugs and ideas: https://github.com/DeepShift-Dev/busybar-kitchen-timers/issues
 changelog: "First release: four named kitchen timers at once, an alarm that names the food that is done, food pictures that steam while they cook, hours for long cooks, and a back display that lists every timer."
 screenshots:
   - screenshots/front-2.png
