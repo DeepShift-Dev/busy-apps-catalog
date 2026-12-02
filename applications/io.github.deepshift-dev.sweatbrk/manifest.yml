@@ -2,8 +2,8 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-sweat-break.git
-    commit_sha: cf22f7d0ebd972ba381d428a70649b9b6b8f7b61
-category: utilities
+    commit_sha: 1a607fddbc369009932efd216d39b843a66facd1
+category: productivity
 short_description: "No-equipment workouts, from a desk break to a full session: a little figure shows each move while the bar keeps time."
 description: |-
   Sweat Break runs a workout for you: it times every set and every rest, counts down the last three seconds with beeps, and shows an animated figure doing each exercise. Every exercise is done on the floor with no equipment, so it fits a short break at the desk as well as a full session.
