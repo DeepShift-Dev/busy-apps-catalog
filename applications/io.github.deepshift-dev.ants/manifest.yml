@@ -2,11 +2,11 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-ant-colony.git
-    commit_sha: 253e9983ef64722ef7fe1039af7bcc09d60097f4
+    commit_sha: 9781ff00bb976c4a2d661b39f6e8a1f201e51fa0
 category: art
 short_description: "A living ant colony for your desk: it digs, forages and grows for months, even while the app is closed."
 description: |-
-  A living ant colony in a cut through the ground, right on your desk. It grows over days and months, keeps living while the app is closed (up to a week at a time), and spreads along four screens of ground, down to a deep level and up into a hill: open it again and the nest has grown, and a time-lapse plays its whole life back in seconds. No two colonies are alike.
+  A living ant colony in a cut through the ground, right on your desk. It grows over days and months, keeps living while the app is closed (up to a week at a time), and spreads along four screens of ground, down to a deep level and up into a hill: open it again and the nest has grown, and holding Start plays its whole life back in seconds. No two colonies are alike.
 
   ## What you see
 
