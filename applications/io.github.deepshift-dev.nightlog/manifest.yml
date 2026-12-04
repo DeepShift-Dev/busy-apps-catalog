@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-night-log.git
-    commit_sha: ba63ab89aab07b5b817cba4c899bb30a8f489cfa
+    commit_sha: a0d863c996645483e0ab46453f904a232a782c4b
 category: utilities
 short_description: "A bedside log of when and why you wake in the night: one press when you wake, the patterns in the morning."
 description: "@CATALOG.md"
