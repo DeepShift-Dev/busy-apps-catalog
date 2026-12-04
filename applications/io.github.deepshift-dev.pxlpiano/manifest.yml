@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-pixel-piano.git
-    commit_sha: 23f912711ee6c9a2666aa23da33dbb85f2e0592b
+    commit_sha: bcb528fe9fe986a5fe3eb64973c3f70efa550ed9
 category: music
 short_description: Which keys make that chord or scale? Dial it in and the notes light up on a two-octave pixel piano.
 description: |-
@@ -24,6 +24,8 @@ description: |-
   - **Hold OK**: hear them the other way, from the highest down.
   - **Hold Start/Pause**: the next inversion of a chord; on the Key page, open that chord on the Chord page.
   - **Back**: back to the Scale page, and from there, leave.
+
+  **Status light**: amber when a control has nothing to do on the page, or a page has nothing to show (such as the Key page of a scale without chords).
 
   The back display shows a larger piano with each lit key's degree beside it (1, b3, 5), every note's name, and on the Key page all seven chords at once. At its foot it lists what each control does on that page.
 
