@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-tavern-table.git
-    commit_sha: 82253050cfdab2c4a063e39a6f4d68b0bff4693e
+    commit_sha: 0eabef131af8eaa1354c83cfb68c6359ac0a8333
 category: games
 short_description: "A game master's improv generator for tabletop RPGs: NPCs, taverns, rumors and loot, with secrets on the back screen."
 description: |-
@@ -28,8 +28,7 @@ description: |-
   - **Town**: a village with a name, what it is known for, its trouble, its leader and its secret
   - **Room**: the next room of a dungeon, something odd in it, what is hidden, the trap and the way on
 
-  More than 2,700 hand-written entries are combined for each roll, so the same result almost never comes twice.
-  Everything is original and written for this app.
+  More than 2,700 original entries are combined for each roll, so the same result almost never comes twice.
 
   ## Light, dark, or both
 
@@ -58,7 +57,7 @@ description: |-
     button skips it
   - A die tumbles across the display in each table's own color, lands with a rattle and a chime, and turns into
     the table's emblem: a tankard, a chest, a signpost, a horned beast
-  - The status lights blink once as each roll lands
+  - **Status light**: one blink in the table's color as each new roll lands (turn it off with **Status lights**)
   - Your last rolls are kept between sessions, and listed on the back display behind the tables
 
   ## Settings
@@ -76,7 +75,7 @@ description: |-
   ## Support
 
   Questions, bugs and ideas: https://github.com/DeepShift-Dev/busybar-tavern-table/issues
-changelog: "First release: fourteen hand-written tables (Name, NPC, Tavern, Rumor, Weather, Loot, Trouble, Road, Shop, Job, Ruin, Monster, Town and Room), a Light, Both or Dark tone, a switch for each table, a players' front display and a game master's back display, OK to keep the top line, and the last 12 rolls kept, and an intro at a tavern table with the title on a signboard (with a setting to turn it off)."
+changelog: "1.0.1: a clearer catalog description, which calls the table entries original and says when the status light blinks. The app itself is unchanged."
 screenshots:
   - screenshots/front-6.png
   - screenshots/front-7.png
