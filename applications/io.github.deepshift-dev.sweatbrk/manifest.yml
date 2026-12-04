@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-sweat-break.git
-    commit_sha: 69ad97e7d2ce2f302568c67003a2995acebc22ac
+    commit_sha: 803a9bfcc8d60c87dda34e19fbe9bc6cc8103c08
 category: productivity
 short_description: "No-equipment workouts, from a desk break to a full session: a little figure shows each move while the bar keeps time."
 description: |-
@@ -13,7 +13,8 @@ description: |-
   - Pick a workout with the wheel and press Start. A five-second count-in gets you into place.
   - A timed set counts down in green, beeps on its last three seconds and moves on by itself, so interval workouts need no hands. A stray press in its first second does nothing.
   - A rest counts down in blue and shows what comes next.
-  - A counted set shows its reps and waits for you: as it begins, it shows the Start/Pause button and the word done, so you know what to press when the set is done.
+  - **Status light**: amber on the count-in, green as each set starts and at the end, blue as a rest starts, and amber when a turn or press does nothing (such as Start in a timed set's first second).
+  - A counted set shows its reps and waits: as it begins, it shows the Start/Pause button and the word done, so you know what to press.
   - A thin line along the top fills as the whole workout goes by, and small squares count the sets of each exercise. The back display shows the whole workout as a list, with a bar that fills as you go and about how long is left.
   - Paused, turn the wheel to change the clock, or press Back to put the workout down for later: pick it again within two hours to go on from the same set.
   - At the end a figure cheers under falling confetti, with how long it took, the sets and reps you did, and a streak of days for that workout. Left alone, it goes back to the menu after two minutes.
@@ -47,7 +48,7 @@ description: |-
   ## Settings
 
   - **Sounds**: a beep on each of the last three seconds, a tone for work, rest and the end, and a soft low note when the wheel goes no further.
-  - **Workout names**: names for the workouts you build on the bar, typed in the BUSY Bar's web page. Name workout in the editor shows the bar's address and where to type.
+  - **Workout names**: names for your own workouts, typed in the BUSY Bar's web page (Name workout in the editor shows its address).
   - **Show tips**: the first-launch tips once, or every time the app opens.
 
   ## Exercise safety
