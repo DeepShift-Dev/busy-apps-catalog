@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-sunrise.git
-    commit_sha: b8846a23b6fd63dc79e33c51f51ff26773b5e152
+    commit_sha: cace61edea56d8908e1e0a6a27fafa618eb006b4
 category: clocks
 short_description: "A wake-up light for the bedside: a sunrise glow before your alarm, and an OK-to-get-up light for children."
 description: |-
@@ -13,12 +13,22 @@ description: |-
   - **First light**: a small deep red glow appears at the bottom edge of the display, as if the sun were just below it.
   - **Colours rising**: the light spreads up and out until it fills the display, warming through red-orange, orange and amber, with soft ripples of light flowing out from the sun.
   - **Sunrise**: gold, then warm white, full at the alarm time, when a swell of light passes up the display.
-  - The bar's own brightness climbs with it in 26 even steps, from the night level to full, and goes back to your setting when you leave the app. The light never flickers; its motion calms as it comes to full.
+  - The bar's own brightness climbs with it in 26 even steps to full (see below). The light never flickers; its motion calms as it comes to full.
 
   ## The alarm
 
   - A short phrase of **soft chimes** or **birdsong** every 5 seconds, a little louder every 45 seconds. Nothing harsh.
+  - **Status light**: a warm amber blink with each phrase (once in the demo).
   - **Start/Pause** (or a turn of the wheel) snoozes, 9 minutes unless set otherwise, so a fumble never silences it for good. **OK** or **Back** stops it. While snoozed, Start/Pause or a turn shows the time. Unanswered, it stops by itself after 30 minutes.
+
+  ## The bar's brightness
+
+  **Dawn brightness** (on by default) lets Sunrise set the BUSY Bar's own brightness; turned off, only the colours change.
+
+  - Night: 4 with **Night display** at Low (the default), 12 at Medium, 0 (the dimmest step) at Lowest or Off.
+  - **Wind down**: from your brightness (60 at most) down to the night level.
+  - Dawn: up to 100, held through the alarm, snoozes and good morning.
+  - Leaving with **Back** gives your brightness back. Closed any other way (a held Back, another app, a restart), the bar keeps its last level, such as 4 at night or 100 after the alarm, until Sunrise opens again.
 
   ## Also
 
@@ -32,7 +42,7 @@ description: |-
   - **OK**: the menu (alarm time, alarm on or off, wind down, demo). In the menu, Start/Pause or OK opens the item chosen; on the alarm time, Start/Pause or OK saves it and switches the alarm on.
   - **Start/Pause**: alarm on or off.
   - **Back**: leave. With the alarm on, a second press is asked for, because a closed app cannot wake you.
-  - The first time it opens, three short tips each show one control with a picture of its button; each press moves on one tip, and Back puts them away. On the display, a control's name is always in blue.
+  - The first time it opens, three short tips each show one control with a picture of its button. Control names are always in blue.
 
   ## Good to know
 
