@@ -2,21 +2,20 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-step-by-step.git
-    commit_sha: 7490fac92bf1d0792fb9bf0f878eb2e7542501df
+    commit_sha: f8c7c78f46199437e40aafff8c4a13a35688b211
 category: productivity
 short_description: "Mornings, homework, bedtime, one step at a time: each step has its own picture and timer. Build your own on the bar."
 description: |-
-  Step by Step walks you through any routine you choose: mornings, getting out the door, homework, bedtime, or one you build yourself. Every step has its own animated picture and its own timer, so the next thing to do is always in front of you. It is made for children, and for adults whose attention wanders.
-
-  Press Start and the first step begins. Tick each step off as you finish it; ticked one too soon, and Back undoes it. Routines are built and edited right on the BUSY Bar, with no typing, and each one keeps a streak of days.
+  Step by Step walks you through any routine you choose: mornings, getting out the door, homework, bedtime, or one you build yourself. Every step has its own animated picture and its own timer, so the next thing to do is always in front of you. It is made for children, and for adults whose attention wanders. Routines are built and edited on the BUSY Bar itself, with no typing, and each keeps a streak of days.
 
   ## How a routine runs
 
   - Pick a routine with the wheel and press Start.
   - The display shows one step: its picture, its name and a countdown.
   - The countdown is green, turns amber near the end, then red and counts up once the time is over.
+  - **Status light**: amber when a step's time is up, green when the routine is done.
   - Press Start when the step is done. A tick appears and the next step begins. OK pauses and goes on.
-  - Ticked one off too soon? Press Back and the step comes back as if it had not been ticked. On the first step, Back cancels the routine.
+  - Ticked one too soon? Back brings it back. On the first step, Back cancels the routine.
   - Need to stop? Pause with OK, then Back leaves; pick the routine again to carry on.
   - Small squares show how far along you are. The back display shows the whole routine as a list.
   - At the end a shower of stars, how long it took, and a streak of days for that routine.
@@ -41,8 +40,9 @@ description: |-
   - **Wheel**: pick a routine. During a step, add or take away a minute.
   - **Start**: begin a routine, then tick off each step when it is done.
   - **OK**: pause a step and go on. Hold it in the menu to edit a routine.
-  - The back display names every control that works on the screen showing.
   - **Back**: undo the last tick; on the first step, cancel the routine. While paused, leave for now.
+
+  The back display names every control that works on the screen showing.
 
   ## Settings
 
