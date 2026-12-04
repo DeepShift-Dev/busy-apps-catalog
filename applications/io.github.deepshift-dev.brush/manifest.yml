@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-plaque-hunter.git
-    commit_sha: cc89fb09afac3381aeddee6559f388c60902791a
+    commit_sha: 7d6ff8bfc4595fdf77f46f83f5d30ed000b1bdee
 category: productivity
 short_description: "Two-minute tooth brushing for kids: chase germ critters out of each part of the mouth and collect all 48."
 description: |-
@@ -15,8 +15,9 @@ description: |-
   - Four germ critters hide in each part. One at a time a critter peeks out, scurries ahead of the brush, wobbles when it is cornered and hops over the brush. Every 8 seconds it pops in a ring of foam, with a word like Gotcha! or Zapped!, and the next one comes out: sixteen in two minutes.
   - The last two in each part hide in the back teeth: the words beside the mouth say **Back teeth**, and the brush goes there after them.
   - The last critter is the boss: it holds out for the final 6 seconds while its health bar drains, then bursts toward you as the two minutes end.
-  - The game sits on top of the timer: every part gets its full 30 seconds, and nothing the child does ends it early.
-  - The time left counts down on the bar, and a chime marks each new part and a soft pop each critter, on the very second. A driving hunt tune written for the app plays along; the Song setting swaps it for a calm one, or turns it off.
+  - Every part gets its full 30 seconds; nothing the child does ends it early.
+  - The time left counts down on the bar, and a chime marks each new part and a soft pop each critter, on the very second. A driving hunt tune made for the app plays along; the Song setting swaps it for a calm one, or turns it off.
+  - **Status light**: the child's colour as each part starts (white with no names), green when the two minutes are done.
   - At the end the clean smile bursts into confetti and a sticker pops out: a sun in the morning, a moon at night.
   - Closed partway? Within half an hour the app offers the brushing back.
 
@@ -25,7 +26,7 @@ description: |-
   - Forty-eight critters drawn for the app, eight of them rare.
   - It grows over the days: the first brushing brings three kinds, then one new kind each brushing, and now and then a rare one hides as the boss.
   - The end card shows a new or rare critter by name, or else the sticker and the days in a row.
-  - **OK** opens the Germ Log, each child's book of critters: turn the wheel for a page each, numbered, with the critter's name and count, or the dark shape of one still hiding; each page turns to its critter's fact by itself. The back display shows the whole collection.
+  - **OK** opens the Germ Log, each child's book of critters: turn the wheel for a page each, with the critter's name and count, or the dark shape of one still hiding; each page turns to its critter's fact by itself. The back display shows the whole collection.
 
   ## Ranks and days in a row
 
@@ -36,7 +37,7 @@ description: |-
 
   - Each named child gets their own critters, rank and row on the family's sticker chart. With no names there is one for everyone.
   - Turn the wheel to pick who is brushing. When one child finishes, the next child still without a sticker comes up.
-  - The back display shows the week's chart for every child. Kind words only: an empty place is a faint sticker shape, waiting. Each week starts a fresh chart.
+  - The back display shows the week's chart for every child. Kind words only: an empty place is a faint sticker shape, waiting.
 
   ## Controls
 
@@ -45,7 +46,7 @@ description: |-
   - **The wheel**: pick who is brushing (with one chart, open the Germ Log); in the Germ Log, turn the pages.
   - **Back**: pause brushing, and press again to stop; close the Germ Log; from the start screen, leave the app.
 
-  Two help lines on the back display name each control. Short tips show the first time, one control each.
+  Short tips show the first time, one control each, and the back display names each control.
 
   ## Settings
 
@@ -55,12 +56,12 @@ description: |-
   - **Song**: Hunt, Calm or Off.
   - **Show tips**: once, or every time the app opens.
 
-  Plaque Hunter works offline, needs no account and sends nothing anywhere. It keeps each child's critters and the last two weeks of stickers on the bar.
+  Plaque Hunter works offline, needs no account and sends nothing anywhere. It keeps each child's critters and stickers on the bar.
 
   ## Support
 
   Questions, bugs and ideas: https://github.com/DeepShift-Dev/busybar-plaque-hunter/issues
-changelog: "First release: a two-minute guide in four parts where germ critters flee the brush and pop, the last two of each part in the back teeth and a boss at the end, chimes on the second and a hunt song written for the app (or a calm one), a Germ Log of 48 critters, hunter ranks and days in a row for each child, and sun and moon sticker charts for up to four children on both displays."
+changelog: "First release: a two-minute guide in four parts where germ critters flee the brush and pop, the last two of each part in the back teeth and a boss at the end, chimes on the second and a hunt song made for the app (or a calm one), a Germ Log of 48 critters, hunter ranks and days in a row for each child, and sun and moon sticker charts for up to four children on both displays."
 screenshots:
   - screenshots/front-1.png
   - screenshots/front-2.png
