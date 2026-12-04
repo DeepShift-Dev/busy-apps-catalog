@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-flurry.git
-    commit_sha: c87aae15932ac97800485f61591a569ccc5407ff
+    commit_sha: f31ace346c5daacb6deb46d867b0c4f16320263b
 category: art
 short_description: "Six snow globes in a row: each press of Start shakes harder, the wheel slides to the next globe, OK turns night to day."
 description: |-
@@ -34,7 +34,7 @@ description: |-
   - **Brightness**: Bright, Dim or Night, for both displays
   - **Between shakes**: a flake now and then, soft snow all the time, or still
   - **Shake by itself**: never, every 15 minutes or hourly (gentle, silent, not counted)
-  - **Shake sound** and **Shake lights**: on or off
+  - **Shake sound** and **Shake lights**: on or off. Shake lights (on by default) blinks the bar's status light ice blue with each press of Start, brighter for a harder shake; shakes by themselves never blink it.
   - **Show tips**: once, or at every launch
 
   All motion is played by the BUSY Bar itself, drawn pixel by pixel for this app. Nothing leaves the bar: no network, no account, no setup.
