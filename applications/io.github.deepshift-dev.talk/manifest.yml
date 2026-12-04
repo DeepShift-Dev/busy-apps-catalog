@@ -2,16 +2,16 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-table-talk.git
-    commit_sha: 2de2420eeb9dcfdac9770ef77a7639ba9ade78ca
+    commit_sha: 61490f7de61a11a3cb0c9a4e48ac2f4840fbdcf0
 category: social
 short_description: "Get the whole table talking: 624 questions for family dinners, friends and couples, dealt one at a time."
 description: |-
-  Table Talk gets the people at your table talking. Put the BUSY Bar in the middle of the table, deal a question, and everybody answers. Three editions in one app, for a family dinner, an evening with friends, or a quiet night for two: 624 questions, all written for this app.
+  Table Talk gets the people at your table talking. Put the BUSY Bar in the middle of the table, deal a question, and everybody answers. Three editions in one app, for a family dinner, an evening with friends, or a quiet night for two: 624 original questions.
 
   ## How it works
 
   - Turn the wheel to pick a deck and press Start/Pause to deal. A card with the deck's emblem leaves the pile, turns over, and the question is on the display, with a line in the deck's colour down its left edge.
-  - Questions are short on purpose. Most fit on the display whole; a longer one rolls on and then back to the top, so the reader never loses their place.
+  - Most fit on the display whole; a longer one rolls on and then back to the top, so the reader never loses their place.
   - The back display shows the whole question at once in large letters, so both sides of the table can read it.
   - No question comes back until its deck is used up, and the BUSY Bar remembers where you are for next time.
   - It is made for a group: the BUSY Bar picks who answers first, takes turns round the table, and in Friends and Couples the questions go deeper as the evening goes on.
@@ -43,7 +43,7 @@ description: |-
 
   - **Follow-ups**: press OK on a question to reveal its follow-up, and the conversation goes deeper instead of jumping on.
   - **Rounds**: the evening deepens from Warm-up to Deeper to Deepest, every five questions.
-  - Family stays the default, and every launch opens on a short title card naming the edition, so you always know which one is on.
+  - Every launch opens on a title card naming the edition, so you always know which one is on.
 
   ## Who answers first
 
@@ -59,21 +59,22 @@ description: |-
   - **OK** (press the wheel): pick who answers first. In Friends and Couples, on a question: its follow-up.
   - **Hold OK** on a question: keep it in Keepers (up to 48), or let it go.
   - **Back**: back to the decks, or leave the app.
-  - The back display names what the buttons do on each screen, Back included. The first launch shows one tip card per control, its name in blue: each press moves on one card, and Back puts them away.
+  - The back display names what the buttons do on each screen. The first launch shows one tip card per control.
 
   ## Settings
 
-  - **Edition** (Family, Friends or Couples), **Who's playing** (names separated by commas), **Who starts** (OK picks, or In turn), **Scroll pace** (slow, medium, fast, or Wheel: a long question moves only when you turn it), **Sounds**, **Show tips** (Once, or Always to see the tip cards at every launch).
+  - **Edition** (Family, Friends or Couples), **Who's playing** (names separated by commas), **Who starts** (OK picks, or In turn), **Scroll pace** (slow, medium, fast, or Wheel: a long question moves only when you turn it), **Sounds**, **Show tips** (Once or Always).
 
   ## Good to know
 
+  - **Status light**: gold when the BUSY Bar names who answers first and when a round goes deeper; the deck's colour (white for Mix) when a deck runs out and is reshuffled; red when a question is kept with Hold OK.
   - Everything is built in: it needs no Wi-Fi and no account, and nothing leaves the BUSY Bar.
   - Names are typed in the BUSY Bar's web page, and the back display shows its address. Everything else can be set on the BUSY Bar itself.
 
   ## Support
 
   Questions, bugs and ideas: https://github.com/DeepShift-Dev/busybar-table-talk/issues
-changelog: "First release: three editions (Family, Friends and Couples) with 624 questions written for the app, follow-ups and deepening rounds in Friends and Couples, a fair pick of who answers first, Keepers for the questions you like, and a back display that shows the whole question."
+changelog: "First release: three editions (Family, Friends and Couples) with 624 original questions, follow-ups and deepening rounds in Friends and Couples, a fair pick of who answers first, Keepers for the questions you like, and a back display that shows the whole question."
 screenshots:
   - screenshots/front-7.png
   - screenshots/front-10.png
