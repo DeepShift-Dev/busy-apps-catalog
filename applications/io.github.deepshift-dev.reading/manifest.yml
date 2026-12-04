@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-reading-log.git
-    commit_sha: 4cef6583e152d158e4166ad95028fdcd893aa9d6
+    commit_sha: 848ea7935629e521765adcc225047a7cb9029445
 category: utilities
 short_description: Each child's reading minutes, kept for the school's weekly log, with a stack of books that grows toward the goal.
 description: "@CATALOG.md"
