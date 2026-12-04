@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/DeepShift-Dev/busybar-table-talk-spicy.git
-    commit_sha: 1021d300ec7972252d27cb6e393b88cf87b9c0bd
+    commit_sha: 786b7d20bedc6d531ead854f70a8ad64520ed798
 category: games
 short_description: "A bold question game for adults (18+): turn up the heat and deal questions round the table, or take a forfeit."
 description: |-
@@ -17,13 +17,13 @@ description: |-
   ## Pass, and take a forfeit
 
   - Rather not answer? Press OK and take a forfeit instead.
-  - Forfeits are playful and harmless, written for the game: hum a love song until someone names it, slow dance with your partner, seduce a sandwich with a dramatic monologue.
-  - Want pressure? Switch on the fuse in the settings: it burns along the top of the display while each player answers, and blows up into a forfeit when it reaches the end.
+  - Forfeits are playful and harmless: hum a love song until someone names it, slow dance with your partner, seduce a sandwich with a dramatic monologue.
+  - Want pressure? Switch on the fuse in the settings: it burns along the top of the display while each player answers, and blows up into a forfeit when it reaches the end, with the bar's status light blinking red.
   - The back display keeps tonight's tally until 4 AM, per player when you add names in the settings.
 
   ## Bold, never explicit
 
-  212 questions and 64 forfeits, all written for this game: flirty at Mild, cheeky at Medium, steamy and suggestive at Hot, with nothing explicit, nothing about drinking, and nothing aimed at a real person. Every time it opens, the game shows an 18+ card asking whether everyone playing is 18 or older, and goes on only when you confirm with Start/Pause (Back leaves). **Every prompt can be passed:** Back on a question goes back to the dial with no forfeit, and OK swaps a forfeit for another.
+  212 questions and 64 forfeits, all original: flirty at Mild, cheeky at Medium, steamy and suggestive at Hot, with nothing explicit, nothing about drinking, and nothing aimed at a real person. Every time it opens, the game shows an 18+ card asking whether everyone playing is 18 or older, and goes on only when you confirm with Start/Pause (Back leaves). **Every prompt can be passed:** Back on a question goes back to the dial with no forfeit, and OK swaps a forfeit for another.
 
   ## Controls
 
